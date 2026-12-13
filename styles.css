@@ -88,6 +88,19 @@ button {
   white-space: nowrap;
 }
 
+.entry-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.entry-link:hover {
+  text-decoration: underline;
+}
+
 .header-stats {
   display: flex;
   align-items: center;
